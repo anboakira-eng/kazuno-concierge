@@ -1,0 +1,9 @@
+{
+  "name": "kazuno-concierge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "鹿角観光コンシェルジェ かづのナビ",
+  "engines": {
+    "node": "20.x"
+  }
+}
